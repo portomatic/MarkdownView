@@ -46,7 +46,7 @@ jobs:
 
   swift:
     name: Swift (Lint / Build)
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -72,7 +72,7 @@ jobs:
 
   snapshot:
     name: Example (Snapshot Tests)
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     steps:
       - name: Checkout
         uses: actions/checkout@v4
